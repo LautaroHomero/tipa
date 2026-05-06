@@ -25,4 +25,7 @@ def run_tests(tests):
                 "error": str(e)
             })
 
+    print(f"Executed {len(tests)} tests.")
+    print(f"Success: {sum(1 for r in results if 'error' not in r and 200 <= r['status_code'] < 300)}")
+
     return results

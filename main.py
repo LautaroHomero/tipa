@@ -3,10 +3,9 @@ from core.parser import load_spec
 from core.generator import generate_tests
 from core.runner import run_tests
 from core.evaluator import evaluate_results
-print("ESTOY EN ESTE ARCHIVO")
 def run(spec_path: str, base_url: str):
     typer.echo(f"Loading spec: {spec_path}")
-
+    print(f"Base URL: {base_url}")
     spec = load_spec(spec_path)
     tests = generate_tests(spec, base_url)
 
