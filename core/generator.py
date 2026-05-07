@@ -7,7 +7,6 @@ def generate_tests(spec, base_url):
     for ep in endpoints:
         url = base_url + ep["path"]
 
-        # Test válido básico
         tests.append({
             "name": f"{ep['method']} {ep['path']} - valid",
             "method": ep["method"],
@@ -16,7 +15,6 @@ def generate_tests(spec, base_url):
             "json": {}
         })
 
-        # Edge case simple (payload vacío)
         tests.append({
             "name": f"{ep['method']} {ep['path']} - empty payload",
             "method": ep["method"],

@@ -27,7 +27,6 @@ class DemoAPIHandler(BaseHTTPRequestHandler):
         return json.loads(raw.decode("utf-8"))
 
     def log_message(self, fmt: str, *args) -> None:
-        # Keep logs readable when running locally
         super().log_message(fmt, *args)
 
     def do_GET(self) -> None:  # noqa: N802

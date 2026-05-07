@@ -7,7 +7,7 @@ def load_spec(path: str):
 def extract_endpoints(spec):
     paths = spec.get("paths", {})
     endpoints = []
-
+    
     for path, methods in paths.items():
         for method, details in methods.items():
             endpoints.append({
